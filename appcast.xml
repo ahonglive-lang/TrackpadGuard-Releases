@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TrackpadGuard</title>
+        <item>
+            <title>0.8.0</title>
+            <pubDate>Mon, 14 Dec 2026 23:12:37 +0800</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://ahonglive-lang.github.io/TrackpadGuard-Releases/TrackpadGuard-0.8.0.dmg" length="2419624" type="application/octet-stream" sparkle:edSignature="qtGSBvn+3kYVIDY31L5XnSYWRvBTW/IYWnq+FeQAAZkWkYOcQNUK7VxtGGsvVM8kjKQI8cklmZw5rE4ORPp/CA=="/>
+        </item>
+    </channel>
+</rss>
